@@ -1,0 +1,3 @@
+1|Camiseta|30000|50
+2|Pantalon|80000|30
+3|Zapatos|150000|20
